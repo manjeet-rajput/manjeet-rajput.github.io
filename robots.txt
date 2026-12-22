@@ -61,5 +61,4 @@ User-agent: archive.org_bot
 Disallow: 
 User-agent: *
 Disallow: 
-Disallow: /cgi-bin/
 Sitemap: https://manjeet-rajput.github.io/sitemap.xml
